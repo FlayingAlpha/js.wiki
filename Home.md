@@ -17,3 +17,5 @@ Web API's
   Callback Queue
   Event Loop 
 ```
+
+# How JS Work
